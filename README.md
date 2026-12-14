@@ -29,6 +29,24 @@ CREATE DATABASE moodtape;
 SHOW DATABASES;
 
 **Date :** 15/12/2026  
+### Diagramme ERD
 
+Le diagramme contient deux tables principales :
+- `playlists` : id, nom, pseudo_createur, mood, publique, date_de_creation.
+- `morceaux` : id, titre, artiste, genre, duree_en_secondes, annee_de_sortie, nombre_d_ecoutes, date_d_ajout, playlist_id.
+
+Relation : une playlist peut contenir plusieurs morceaux (`playlists.id` → `morceaux.playlist_id`).
+
+![Diagramme ERD](files/ERD/diagram.png)
+
+### Création des tables dans la base `moodtape`
+
+Après la création de la base et du diagramme ERD, les tables ont été créées et vérifiées dans MySQL :
+
+- **Sélection de la base :** `USE moodtape;` puis vérification avec `SHOW TABLES;`.
+- **Table `playlists` :** contient `id`, `nom`, `pseudo_createur`, `mood` (avec contrainte `CHECK` sur `study`, `gym`, `chill`, `road_trip`, `party`), `publique` et `data_de_creation`.
+- **Table `morceaux` :** contient `id`, `titre`, `artiste`, `genre`, `duree_en_secondes` (`CHECK > 0`), `annee_de_sortie`, `nombre_d_ecoutes` (`CHECK >= 0`), `date_d_ajout` et `playlist_id`.
+- **Relation :** clé étrangère `playlist_id` vers `playlists(id)` avec `ON DELETE CASCADE`.
+- **Vérification :** structure confirmée avec `DESCRIBE playlists;` et `DESCRIBE morceaux;`.
 
 
