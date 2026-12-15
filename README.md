@@ -49,4 +49,15 @@ Après la création de la base et du diagramme ERD, les tables ont été créée
 - **Relation :** clé étrangère `playlist_id` vers `playlists(id)` avec `ON DELETE CASCADE`.
 - **Vérification :** structure confirmée avec `DESCRIBE playlists;` et `DESCRIBE morceaux;`.
 
+### Insertion des données de test (`seed.sql`)
 
+- Création du fichier `seed.sql` avec des données d'exemple pour `playlists` et `morceaux`.
+- Exécution du fichier dans la base `moodtape`.
+- Vérification des données insérées avec `SELECT * FROM playlists;` et `SELECT * FROM morceaux;`.
+### Opérations CRUD (`crud.sql`)
+
+- Fichier `crud.sql` créé et testé sur la table `morceaux` dans la base `moodtape`.
+- **Create :** `INSERT INTO morceaux ...`
+- **Read :** `SELECT * FROM morceaux WHERE id = 20;`
+- **Update :** `UPDATE morceaux SET nombre_d_ecoutes = nombre_d_ecoutes + 1 WHERE id = 20;`
+- **Delete :** `DELETE FROM morceaux WHERE id = 21;`
