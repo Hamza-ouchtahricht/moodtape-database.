@@ -61,3 +61,14 @@ Après la création de la base et du diagramme ERD, les tables ont été créée
 - **Read :** `SELECT * FROM morceaux WHERE id = 20;`
 - **Update :** `UPDATE morceaux SET nombre_d_ecoutes = nombre_d_ecoutes + 1 WHERE id = 20;`
 - **Delete :** `DELETE FROM morceaux WHERE id = 21;`
+
+
+
+
+## Requêtes et Bonus (Jour 4 & 5)
+
+### Requêtes SQL (`queries.sql` et `bonus_jointures.sql`)
+- **Niveaux 1 à 3 :** lecture, filtrage (`WHERE`, `LIKE`, `BETWEEN`, `IN`), tri (`ORDER BY`) et limitation (`LIMIT`).
+- **Niveaux 4 et 5 :** calculs avec `COUNT`, `SUM`, `AVG`, `MIN`, `MAX`, `ROUND`, et regroupements avec `GROUP BY` et `HAVING`.
+- **Bonus jointures :** utilisation de `INNER JOIN` et `LEFT JOIN` pour relier `morceaux` et `playlists`, calculer la durée totale par playlist et afficher les playlists vides (`WHERE morceaux.id IS NULL`).
+
